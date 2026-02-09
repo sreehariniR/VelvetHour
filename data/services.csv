@@ -1,0 +1,44 @@
+serviceId,salonId,name,description,price,durationMinutes
+a635902e-54ea-4e87-a6ea-87e725a8fb63,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+2b36e526-6adf-4b70-bcd7-a1e9e86a2301,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Hair Coloring,Professional hair coloring service,3000.00,120
+1eba7d99-46a7-4cfc-a0cb-3d2e6510932e,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Facial Treatment,Rejuvenating facial treatment,2000.00,90
+a9468b3f-6528-481f-aebf-5d57e3e35009,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Manicure & Pedicure,Complete nail care service,1200.00,75
+467f0cc0-088e-4a2a-a21a-6deeca4c0233,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Bridal Makeup,Complete bridal makeup package,8000.00,180
+d3a7081e-68ad-4d03-8cc6-c76534b5145b,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Skin Care,Premium Skin care,3000.00,120
+fec16ac3-a824-4986-8530-ea2b0e660e33,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Facial Treatment,Rejuvenating facial treatment,2000.00,90
+ca9a2dd4-5cd8-4999-a7c3-45b23533d21d,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Bridal Makeup,Complete bridal makeup package,8000.00,180
+0ea2e79a-5a20-4cd6-9dcb-1e30d7d445ec,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Hair Spa,Relaxing hair spa treatment,2500.00,90
+653c1d4d-eab3-4f0e-a6fb-ce4893e4ef07,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Keratin Treatment,Professional keratin hair treatment,5000.00,150
+795e6288-35c0-42ed-92f3-fedb8b4b8b2a,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+c4563532-c08a-4735-b982-193e27178698,92ff51a0-1bc7-4338-b2d2-417c522df93c,Bridal Makeup,Complete bridal makeup package,8000.00,180
+d85c1175-2508-4a31-bd17-fdd9bb9840e2,92ff51a0-1bc7-4338-b2d2-417c522df93c,Men's Grooming,Complete men's grooming package,1000.00,45
+2244e60e-3c5c-4269-bb0b-9e80c323db08,92ff51a0-1bc7-4338-b2d2-417c522df93c,Hair Coloring,Professional hair coloring service,3000.00,120
+367e1020-2306-42a7-8358-4ebf5caa5447,92ff51a0-1bc7-4338-b2d2-417c522df93c,Hair Spa,Relaxing hair spa treatment,2500.00,90
+d3a520e4-d1a2-4387-a3d0-f1c3e64a85a6,92ff51a0-1bc7-4338-b2d2-417c522df93c,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+5cd0cd9b-c9ab-4d99-a9c9-2fd4b8b1dd3e,92ff51a0-1bc7-4338-b2d2-417c522df93c,Manicure & Pedicure,Complete nail care service,1200.00,75
+a0e6174c-1ec0-4ca2-a339-2022645a3fc3,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Bridal Makeup,Complete bridal makeup package,8000.00,180
+74dc14e4-0fae-4f4e-98d0-7a08d5d7b9c4,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Keratin Treatment,Professional keratin hair treatment,5000.00,150
+ef40728b-d153-46e8-800d-ef82889ad3a8,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Facial Treatment,Rejuvenating facial treatment,2000.00,90
+de86838b-dfba-4998-9074-12d1c2730b03,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Hair Spa,Relaxing hair spa treatment,2500.00,90
+4b047d9c-3318-4fa9-a41b-97b9a6d3b419,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+d14acfff-f7f1-4b7b-82e2-c78d95957145,42c93238-13be-4edb-96d9-d9a036f1b4ab,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+92cd172b-b200-4311-8911-a5b71dacd164,42c93238-13be-4edb-96d9-d9a036f1b4ab,Hair Coloring,Professional hair coloring service,3000.00,120
+cb6126c4-f89f-4d02-bfa6-f5806ddee29b,42c93238-13be-4edb-96d9-d9a036f1b4ab,Facial Treatment,Rejuvenating facial treatment,2000.00,90
+086630c2-1566-4619-a910-9d6d3d7c1ba0,42c93238-13be-4edb-96d9-d9a036f1b4ab,Manicure & Pedicure,Complete nail care service,1200.00,75
+15eeec72-d3c3-4573-ba08-9528d0391918,42c93238-13be-4edb-96d9-d9a036f1b4ab,Bridal Makeup,Complete bridal makeup package,8000.00,180
+17a419ec-6566-4167-a760-a60801577d2c,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Men's Grooming,Complete men's grooming package,1000.00,45
+d7c28314-c147-49b5-84cb-b4f7f5e793a0,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Bridal Makeup,Complete bridal makeup package,8000.00,180
+0b216219-8314-423c-a38a-28e911291865,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Hair Coloring,Professional hair coloring service,3000.00,120
+a8f95499-52dc-4f99-9236-c0c4f76d93e6,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Facial Treatment,Rejuvenating facial treatment,2000.00,90
+2c795650-206c-408c-9ce5-edff7a346c7e,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Hair Spa,Relaxing hair spa treatment,2500.00,90
+68f85415-f40f-4591-8ed0-d4c398bb28ed,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Keratin Treatment,Professional keratin hair treatment,5000.00,150
+4e30b4c4-9bdb-432c-871a-484db5441435,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Bridal Makeup,Complete bridal makeup package,8000.00,180
+bfb8ad9d-7842-4825-9f89-7e92cdf1d738,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+1df596cc-22c2-4e4d-95dd-bd84ff6796a9,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Hair Coloring,Professional hair coloring service,3000.00,120
+346fb116-97c9-4fdc-be09-1ed374326eb6,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Facial Treatment,Rejuvenating facial treatment,2000.00,90
+7979bd64-746d-418c-a2a5-ad2e5da6589f,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Hair Spa,Relaxing hair spa treatment,2500.00,90
+af8f24af-73eb-4997-8ffa-eaf8c3e78e11,fc2828e6-d153-4369-8534-30bc5c44ded6,Keratin Treatment,Professional keratin hair treatment,5000.00,150
+9d24362d-20be-4d76-94e1-f98b4ea58950,fc2828e6-d153-4369-8534-30bc5c44ded6,Bridal Makeup,Complete bridal makeup package,8000.00,180
+71925d74-b88f-41f4-939e-abd22654dbd7,fc2828e6-d153-4369-8534-30bc5c44ded6,Hair Cut & Style,Professional hair cutting and styling,1500.00,60
+4ed1f101-cbf4-47ba-82ed-e077ef0318bc,fc2828e6-d153-4369-8534-30bc5c44ded6,Hair Spa,Relaxing hair spa treatment,2500.00,90
+dc8899bf-d4bc-44d2-85bb-e55580a36979,fc2828e6-d153-4369-8534-30bc5c44ded6,Facial Treatment,Rejuvenating facial treatment,2000.00,90

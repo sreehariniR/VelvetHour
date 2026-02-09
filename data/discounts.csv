@@ -1,0 +1,1 @@
+discountId,salonId,discountName,discountAmount,discountPercentage,minimumAmount,validFrom,validTo,isActive,maxUses,currentUses,applicableServiceIds,description

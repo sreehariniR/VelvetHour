@@ -1,0 +1,6 @@
+userId,name,email,password,location,contactNumber,userType,salonId
+4fceaa0d-a34a-4bd5-93dd-14b68ad281d1,Sarita Lakshmanan,sarita.lakshmanan@gmail.com,password123,Mumbai,+91-7593820266,CUSTOMER,
+6b2c4433-5c5c-4cc6-a710-fe5252887961,Priya Sharma,priya.sharma@gmail.com,password456,Hyderabad,+91-7147281048,CUSTOMER,
+600bf1b0-bcac-4ef4-9231-bc163a3c9913,Ramesh Subramanian,ramesh.subramanian@gmail.com,nive123,Hyderabad,+91-8600072644,CUSTOMER,
+8e652b40-bce7-48a3-8da3-0535faa160a0,Aashi,aashi@gmail.com,123,Mumbai,7812783722,SALON_MANAGER,5f06d8d3-6d2e-47f6-a2f0-6516566a6047
+ed45f638-92f0-4026-9fe1-3ae816dbcdc0,Hasswanth,hasshu@gmail.com,hasshu123,Mumbai,9043246521,CUSTOMER,

@@ -1,0 +1,2 @@
+customerId,membershipId,status,startDate,expiryDate,lastPaymentDate,totalBookings,totalSpent,autoRenewal
+6b2c4433-5c5c-4cc6-a710-fe5252887961,3d7c2dd9-afd7-452a-82ed-c4e2649b656c,PLATINUM,2025-10-20,2026-10-20,2025-10-20,2,8075.00,false

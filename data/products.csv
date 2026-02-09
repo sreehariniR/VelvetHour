@@ -1,0 +1,45 @@
+productId,salonId,name,description,price,stockQuantity
+1e02ffd4-7aa0-4b62-9f37-df6b05027dea,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,48
+6f18ee70-fede-4c1c-9c2c-e6cf1f694ae4,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Hair Conditioner,Deep conditioning treatment,600.00,30
+0c84c39f-c30e-4178-acb5-b23844c9137c,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Face Cream - Anti-Aging,Premium anti-aging face cream,1500.00,25
+bc786871-5516-4da7-8cd3-42a74d2b3618,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Nail Polish Set,Professional nail polish collection,400.00,100
+2b1a4f6d-9f7e-4a2c-8b6d-3d4f7a2e9c11,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Kesh Orya Ayurvedic Hair Oil,Herbal oil with bhringraj and amla for hair growth,350.00,79
+b3c5d6e7-f8a9-4b0c-9d5e-9a4c3b2f7e99,5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Rose & Honey Lip Balm,Hydrating lip balm with rose and honey,150.00,200
+ad227d48-a42a-4ebb-9251-69b555c80d49,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Nail Polish Set,Professional nail polish collection,400.00,100
+a48157d8-d8b8-4aa9-8180-bf132d0c3ee8,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Face Cream - Anti-Aging,Premium anti-aging face cream,1500.00,25
+57963252-7fc3-4808-ba05-8596c2082559,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Hair Conditioner,Deep conditioning treatment,600.00,30
+62ec21e6-e969-4275-a623-5c7cea53733d,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,50
+4c9f8b2a-6d5e-4e3f-9b1c-2a7d8e1f0b22,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Patanjali Aloe Vera Shampoo,Natural aloe vera shampoo for daily use,220.00,120
+c4d6e7f8-a9b0-4c1d-8e6f-0b5a4c3d8f00,a9ee3aaa-07e8-446c-a493-9a23f0f96524,Ayurvedic Beard Oil - Cedarwood,Beard oil for nourishment and shine,280.00,60
+51948d4d-8e55-4892-a3ce-683c374fb89e,92ff51a0-1bc7-4338-b2d2-417c522df93c,Nail Polish Set,Professional nail polish collection,400.00,100
+d50dc342-16b3-411d-899e-02e6b9683afb,92ff51a0-1bc7-4338-b2d2-417c522df93c,Face Scrub,Exfoliating face scrub,500.00,40
+1c055b16-e20a-4b02-ab27-d840b4fa920b,92ff51a0-1bc7-4338-b2d2-417c522df93c,Hair Oil - Coconut,Natural coconut hair oil,300.00,75
+9272f1be-7cca-422b-89d7-48f8f94d4e64,92ff51a0-1bc7-4338-b2d2-417c522df93c,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,50
+5d7a9c3b-8f6d-4b1a-9c2f-3b8e7a4c1d33,92ff51a0-1bc7-4338-b2d2-417c522df93c,Indus Glow Face Pack,Multani mitti and turmeric face pack for glow,180.00,200
+d5e7f8a9-b0c1-4d2e-9f7a-1c6b5d4e9f11,92ff51a0-1bc7-4338-b2d2-417c522df93c,Jasmine Hair Mist,Lightweight hair mist with jasmine fragrance,180.00,150
+d9149495-cab6-40f4-bfa2-81c2c4bc3445,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Hair Oil - Coconut,Natural coconut hair oil,300.00,75
+3f5e7147-24b0-4530-8c88-43efeb0a1f8c,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Face Scrub,Exfoliating face scrub,500.00,40
+753bb46b-97e6-45d5-97c5-4e27742b16f1,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Hair Serum,Professional hair serum,700.00,35
+e0b3dce9-ff8a-493c-a78c-9d44f0aea72d,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Hair Conditioner,Deep conditioning treatment,600.00,30
+6e8b0d4c-7a6f-4c9e-8b2d-4c9f7a5e2f44,c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Ayurveda Hair Mask - Amla & Shikakai,Deep conditioning herbal hair mask,320.00,60
+f28cb6ee-0964-4519-96fc-fd56047b7ad0,42c93238-13be-4edb-96d9-d9a036f1b4ab,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,50
+bb6f6256-7ca5-4a82-be52-b8ef9b2bbab5,42c93238-13be-4edb-96d9-d9a036f1b4ab,Hair Conditioner,Deep conditioning treatment,600.00,30
+c058af33-fdd5-4a3e-bf31-1743f85165fe,42c93238-13be-4edb-96d9-d9a036f1b4ab,Face Cream - Anti-Aging,Premium anti-aging face cream,1500.00,25
+79956260-e45b-47c9-bb7a-135b8e3ac5fe,42c93238-13be-4edb-96d9-d9a036f1b4ab,Nail Polish Set,Professional nail polish collection,400.00,100
+7f9c1e5d-8b7f-4d2a-9c3e-5d0f8b6a3e55,42c93238-13be-4edb-96d9-d9a036f1b4ab,Saffron Silk Face Serum,Anti-aging serum infused with saffron,950.00,30
+6bbfe28e-a0b0-434e-b233-63f0c6f8e7fa,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Face Scrub,Exfoliating face scrub,500.00,40
+f8361129-2672-4a1e-967c-4716341d96d5,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,50
+5180bed6-f8c4-4736-b56d-e4c5d75646fd,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Face Cream - Anti-Aging,Premium anti-aging face cream,1500.00,25
+18c9ae5b-e8ba-457e-a3c6-3185d8ec187a,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Lip Balm Set,Moisturizing lip balm collection,250.00,60
+8a0d2f6e-9c8f-4e3b-8d2f-6e1a9b7c4f66,1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Neem & Tulsi Anti-Dandruff Shampoo,Herbal dandruff control shampoo,240.00,90
+9f7efd5a-8316-4045-9fb1-e63e873e5487,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Hair Conditioner,Deep conditioning treatment,600.00,30
+fb3a11a2-952d-4099-8f72-85de9c248fa4,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Face Cream - Anti-Aging,Premium anti-aging face cream,1500.00,25
+8ca1f5c4-a1de-4d35-9e24-3a2cbb7b2f96,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,50
+80f85c6a-e845-42ed-904d-69cac280d8c2,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Lip Balm Set,Moisturizing lip balm collection,250.00,60
+9b1e3f7f-0a9f-4b2c-8e3f-7f2b0c8d5e77,bf9e1e0d-8a87-4269-8786-060f7986c3a5,Henna Natural Hair Color - Brown,Temporary natural henna hair color,300.00,70
+86f59ebe-4667-40d2-b22a-10a11d06ee2e,fc2828e6-d153-4369-8534-30bc5c44ded6,Hair Conditioner,Deep conditioning treatment,600.00,30
+2f2953b8-cae6-4365-8930-8d9a5b3cfc8e,fc2828e6-d153-4369-8534-30bc5c44ded6,Hair Shampoo - Premium,Professional hair shampoo for all hair types,800.00,50
+8e3fd4c8-246a-4fc1-a5d3-4ef7ac91d902,fc2828e6-d153-4369-8534-30bc5c44ded6,Nail Polish Set,Professional nail polish collection,400.00,100
+595ab58c-14b1-431f-a753-28134571440b,fc2828e6-d153-4369-8534-30bc5c44ded6,Hair Oil - Coconut,Natural coconut hair oil,300.00,75
+aa081f41-e63c-4b3e-98d5-ba2a906f2f20,fc2828e6-d153-4369-8534-30bc5c44ded6,Face Scrub,Exfoliating face scrub,500.00,40
+a2b4c5d6-e7f8-4a9b-8c4d-8f3b2a1e6f88,fc2828e6-d153-4369-8534-30bc5c44ded6,Herbal Body Lotion - Sandalwood,Moisturizing sandalwood body lotion,350.00,110

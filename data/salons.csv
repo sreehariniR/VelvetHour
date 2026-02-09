@@ -1,0 +1,11 @@
+salonId,name,address,latitude,longitude,totalCapacity,onlineBookingCapacity,currentOnlineBookings
+5f06d8d3-6d2e-47f6-a2f0-6516566a6047,Velvet Hour - Mumbai Central,"123 Fashion Street, Mumbai, Maharashtra",19.076000,72.877700,50,10,7
+a9ee3aaa-07e8-446c-a493-9a23f0f96524,Studio Aura - Mumbai,"High Street Phoenix, Lower Parel, Mumbai",19.017600,72.856200,52,9,3
+92ff51a0-1bc7-4338-b2d2-417c522df93c,Nirvana Salon - Noida,"DLF Mall of India, Noida",28.535500,77.391000,47,12,0
+c8748dbd-ec31-4c70-b8a9-fc21ccbed501,Kaya Salon - Chennai,"Phoenix MarketCity, Velachery, Chennai",12.980100,80.220600,37,11,0
+42c93238-13be-4edb-96d9-d9a036f1b4ab,Style Sutra - Delhi,"456 Beauty Lane, Delhi, NCR",28.613900,77.209000,40,8,0
+1f1c10c7-d78c-43e4-a320-60f46e9d86aa,Aroma Salon - Mumbai Kurla,"Phoenix MarketCity, Kurla West, Mumbai",19.076000,72.877700,36,6,0
+bf9e1e0d-8a87-4269-8786-060f7986c3a5,Saffron Salon - Saket,"Select City Walk, Saket, New Delhi",28.535500,77.218900,40,8,0
+fc2828e6-d153-4369-8534-30bc5c44ded6,Sanskriti Salon - Koramangala,"Forum Mall, Koramangala, Bangalore",12.935200,77.624500,44,10,0
+747539df-2d1c-4378-b9dc-97fd1677d2f6,Velvet Hour - New York Downtown,"123 Style St, New York",40.712800,-74.006000,50,10,0
+13668119-93e6-4720-94f0-bcf660fd7cb6,Velvet Hour - New York Uptown,"456 Beauty Ave, New York",40.783100,-73.971200,40,8,0
